@@ -238,3 +238,115 @@ basics. Clifftop Retreat keeps ten enablers.
   the game for a Melee commander; also taps for any colour for 1 life
 - Clifftop Retreat -- ten Mountain/Plains enablers remain after the swap
 - Jetmir's Garden -- always tapped, but it is the triome and every fetch can find it
+
+# LOGGED GAMES
+
+Turn numbers are **sleepy's own turns**, derived from the seating rotation, not Forge's log turns.
+
+| # | Date | Result | Own turn | Clock | Won / lost by |
+|---|---|---|---|---|---|
+| 1 | 2026-12-08 | **W** | 7 | 23m51s | **Three combat phases on one turn** — Tifa + Helm of the Host. Brody to 21 commander damage, other two to −10 and −3 |
+
+### Logged win — 2026-12-08, four-player pod, won on own turn 7 (log turn 25), 23m51s
+
+sleepy 1 — Brody 0, Isaiah 0, Cordale 0. **First logged game for this deck.** Finished on **82 life**
+having taken **zero combat damage all game** — the only life lost was Karplusan Forest and Brushland
+pinging for 1, and Shadowspear's lifelink paid it back many times over.
+
+Seating was **sleepy** → Brody → Isaiah → Cordale, so sleepy's turns were log turns 1, 5, 9, 13, 17,
+21 and 25 — **own turn 7**.
+
+**THREE COMBAT PHASES ON OWN TURN 7, AND THE COUNT WAS LOCKED IN BY THE FIRST ONE.**
+
+Tifa's second ability is *"whenever one or more creatures you control with power 7 or greater deal
+combat damage to a player, untap all creatures you control. **If it's the first combat phase of your
+turn**, there is an additional combat phase after this phase."*
+
+**The intervening-if is the whole story. Only the first combat phase generates extras — combats 2
+onward untap your team and nothing more.** The number of combats you get is fixed the moment your
+first combat damage resolves. It does not loop.
+
+**But it triggers once per Tifa, per player damaged, and every resolution adds its own combat.** In
+the first combat of own turn 7 there were **two** Tifas (the real one plus a Helm of the Host token)
+and **two** players took damage from a 7+ power creature — Isaiah for 13 off Tifa (100), Brody for 9
+off Tifa (430). Cordale was only hit by the 4-power Armored Skyhunter, which does not count.
+
+```
+2 Tifa abilities × 2 players damaged by 7+ power = 4 triggers = 4 additional combat phases
+```
+
+**Four extra combats were banked off one combat; only two were needed.** The log shows the trigger
+resolving in triplicate per damaged player as the Tifa count climbed.
+
+**THE FORMULA, for planning the turn:**
+
+> **combats = 1 + (number of Tifa abilities on the battlefield) × (opponents your 7-power creatures
+> connect with in the FIRST combat)**
+
+| Tifas out | Opponents connected (first combat) | Extra combats | Total |
+|---|---|---|---|
+| 1 | 1 | 1 | 2 |
+| 2 | 2 | 4 | 5 |
+| 3 | 3 | 9 | 10 |
+| **4** | **3** | **12** | **13** |
+
+**A Tifa does not have to attack, or even be the creature dealing the damage, to contribute a
+trigger.** The ability reads *"one or more creatures **you control** with power 7 or greater"* — so
+any 7-power attacker of yours connecting turns on **every** Tifa's ability at once. A Tifa sitting
+home as a blocker still adds its multiplier.
+
+**What this means in practice: load the board before the first combat, and spread that first attack
+across every opponent you can reach.** Nothing you deploy in combats 2+ adds a single extra combat.
+
+**HELM OF THE HOST MAKES A TIFA EVERY COMBAT PHASE, AND THOSE TOKENS DO NOT ADD COMBATS.** *"At the
+beginning of combat on your turn, create a token that's a copy of equipped creature"* fires at the
+start of **each** combat, so the board was Tifa 100 + 430 in combat 1, +437 in combat 2, +446 in
+combat 3 — four Tifas by the end. **The tokens arriving in combats 2+ failed the first-combat check,
+so they only added bodies and damage.** Deploy Helm a turn early so its token exists for combat one.
+
+**RULING — HELM OF THE HOST TOKENS DEAL NO COMMANDER DAMAGE.** The token copy is explicitly *"not
+legendary"* and is not your commander, so only the original Tifa (100) counts toward 21. Brody died
+to commander damage off **Tifa (100) alone: 9 on own turn 6, then 16 on own turn 7** = 25. The three
+token Tifas hitting him contributed nothing to that total even though they dealt more damage than she
+did.
+
+**THERE IS NO MAIN PHASE BETWEEN THE EXTRA COMBATS.** Tifa grants a combat phase only. Equip is
+sorcery-speed, so even at equip {0} off Puresteel Paladin's metalcraft you cannot move swords around
+mid-chain. **Everything has to be attached in the precombat main phase.** The log bears this out:
+every Equipment that joined mid-combat did so through a *triggered* ability — Armored Skyhunter's
+attack trigger putting Sword of Feast and Famine and Sword of Forge and Frontier onto the
+battlefield, and Hammer of Nazahn's own attach clause. That is the existing piloting note about
+Skyhunter confirmed in play.
+
+**MELEE IS WHAT GETS TIFA TO SEVEN.** She is a 4/4 base; melee is +1/+1 for each opponent attacked
+this combat, so **attacking all three opponents makes her exactly 7/7 and switches on her own
+ability with no equipment at all.** The existing piloting line "attack all opponents when you can"
+is not a damage optimisation — it is the on-switch for the extra-combat engine.
+
+**THE TURN, STEP BY STEP**
+
+| Combat | Helm token | Attacks | Damage |
+|---|---|---|---|
+| 1 | Tifa 430 | Tifa 430 → Brody, Tifa 100 → Isaiah, Skyhunter → Cordale | Isaiah 40 → 27, Brody 31 → 22, Cordale 25 → 21 |
+| 2 | Tifa 437 | Tifa 100 + Skyhunter → Brody, Tifa 430 → Isaiah, Tifa 437 → Cordale | **Brody 22 → 2** (and past 21 commander damage), Isaiah 27 → 15, Cordale 21 → 12 |
+| 3 | Tifa 446 | Tifa 446/437/430 → Isaiah, Tifa 100 + Skyhunter → Cordale | **Cordale 12 → −10, Isaiah 18 → −3** |
+
+sleepy went **35 → 48 → 64 → 82** across the three combats on Shadowspear lifelink.
+
+**SUPPORT THAT PAID**
+
+- **Kutzil, Malamet Exemplar** — *"your opponents can't cast spells during your turn"* meant none of
+  the three could interact with a three-combat turn at all. Its draw trigger also fired every combat
+  (every Tifa had power greater than its base power from melee).
+- **Kodama of the West Tree** — a basic land per modified creature connecting, which is why the land
+  count kept climbing through the extra combats.
+- **Sword of Feast and Famine** untapped all lands on each connection, and **Puresteel Paladin** drew
+  a card off every Equipment entering, including the ones Armored Skyhunter flipped up.
+
+**Opponents:** Brody on Simic value (Berta, Wise Extrapolator, Hollow One, Demolition Field, Wurm's
+Tooth), Isaiah on white Equipment/tokens (Raph's Jitte, Light of Sanction, War Oracle, Sand Scout),
+Cordale on Rakdos (Bandit's Haul, Moonsilver Spear, Rush of Dread, Food Fight). **Nobody attacked
+sleepy once.**
+
+**Forge's header says "Game Outcome: Turn 13"; the log body runs to turn 25.** `ceil(25/2) = 13`.
+**Ninth consecutive confirmation** of the halving rule, now across four decks.
