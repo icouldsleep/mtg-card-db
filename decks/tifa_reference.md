@@ -246,6 +246,8 @@ Turn numbers are **sleepy's own turns**, derived from the seating rotation, not 
 | # | Date | Result | Own turn | Clock | Won / lost by |
 |---|---|---|---|---|---|
 | 1 | 2026-12-08 | **W** | 7 | 23m51s | **Three combat phases on one turn** — Tifa + Helm of the Host. Brody to 21 commander damage, other two to −10 and −3 |
+| 2 | 2026-12-08 (2nd) | **W** | 12 | 52m52s | **Won from 3 life** with Tifa's engine never once online. Gilgamesh + Hammer of Nazahn through an Austere Command |
+| 3 | 2026-12-10 | **W** | 14 | 17m07s | **Double strike doubles the extra combats** — Embercleave on Armored Skyhunter; free Austere Command off Buster Sword |
 
 ### Logged win — 2026-12-08, four-player pod, won on own turn 7 (log turn 25), 23m51s
 
@@ -278,17 +280,29 @@ off Tifa (430). Cordale was only hit by the 4-power Armored Skyhunter, which doe
 **Four extra combats were banked off one combat; only two were needed.** The log shows the trigger
 resolving in triplicate per damaged player as the Tifa count climbed.
 
-**THE FORMULA, for planning the turn:**
+**THE FORMULA, for planning the turn — CORRECTED 2026-12-10, see game 3.**
 
-> **combats = 1 + (number of Tifa abilities on the battlefield) × (opponents your 7-power creatures
-> connect with in the FIRST combat)**
+The version first written here counted *opponents damaged*. That undercounts. What the trigger
+actually keys on is **combat-damage events**, and a combat phase can contain two of them — the
+first-strike damage step and the regular damage step. **Double strike therefore doubles the number
+of extra combats**, and so does first strike on one attacker alongside normal damage on another.
 
-| Tifas out | Opponents connected (first combat) | Extra combats | Total |
-|---|---|---|---|
-| 1 | 1 | 1 | 2 |
-| 2 | 2 | 4 | 5 |
-| 3 | 3 | 9 | 10 |
-| **4** | **3** | **12** | **13** |
+> **combats = 1 + (number of Tifa abilities on the battlefield) × (combat-damage events dealt to
+> players by your 7+ power creatures during the FIRST combat phase)**
+
+| Tifas out | Opponents hit (first combat) | Double strike? | Extra combats | Total |
+|---|---|---|---|---|
+| 1 | 1 | no | 1 | 2 |
+| 1 | 1 | **yes** | **2** | **3** |
+| 2 | 2 | no | 4 | 5 |
+| 2 | 2 | **yes** | **8** | **9** |
+| 3 | 3 | no | 9 | 10 |
+| **4** | **3** | no | 12 | 13 |
+| **4** | **3** | **yes** | **24** | **25** |
+
+**This makes Embercleave the best Equipment in the deck for the engine, by a distance** — not for
+its +1/+1 but because double strike splits the first combat into two damage events and doubles
+every extra combat that comes out of it. Game 3 got three combats out of a single Tifa this way.
 
 **A Tifa does not have to attack, or even be the creature dealing the damage, to contribute a
 trigger.** The ability reads *"one or more creatures **you control** with power 7 or greater"* — so
@@ -350,3 +364,134 @@ sleepy once.**
 
 **Forge's header says "Game Outcome: Turn 13"; the log body runs to turn 25.** `ceil(25/2) = 13`.
 **Ninth consecutive confirmation** of the halving rule, now across four decks.
+
+### Logged win — 2026-12-08 (2nd game), four-player pod, won on own turn 12 (log turn 44), 52m52s
+
+sleepy 1 — Brody 0, Isaiah 0, Cordale 0. **Won from 3 life, with Tifa's engine never once online.**
+Her power-7 trigger did not fire a single time all game — no extra combat phase appears anywhere in
+the log. She was cast four times, spent twice as a chump blocker, and died twice. **Gilgamesh,
+Master-at-Arms won this game; the commander was a speed bump.** Finished on 34 life.
+
+Seating was Isaiah → Cordale → **sleepy** → Brody, so sleepy's turns were log turns 3, 7, 11, 15,
+19, 23, 27, 31, 35, 39, 42 and 44 — **own turn 12**.
+
+**THE DECK'S OWN TRICK, POINTED BACK AT IT.** Cordale equipped a Hero Token with **Genji Glove** —
+*"equipped creature has double strike. Whenever equipped creature attacks, if it's the first combat
+phase of the turn, untap it. After this phase, there is an additional combat phase."* **The same
+first-combat-only clause Tifa has**, on a 21-power double striker:
+
+| Log turn | Damage | sleepy |
+|---|---|---|
+| 35 | 21 + 21 | **51 → 9** |
+| 38 | 9 + 9 | **21 → 3** |
+
+**sleepy sat on 3 life for two full rotations.** 42 damage in one turn, then 18 more.
+
+**HAMMER OF NAZAHN IS SWEEPER INSURANCE, NOT JUST +2/+0.** On log turn 34 Cordale cast **Austere
+Command** choosing *destroy all enchantments* + *destroy all creatures with mana value 4 or
+greater*. It killed **Tifa (MV 4)** and **Forge Anew**, plus three of Isaiah's fatties.
+
+**Gilgamesh is MV 6 and survived, because Hammer of Nazahn was attached** — *"equipped creature gets
++2/+0 and has indestructible."* Austere Command destroys; indestructible beats destroy. **Tifa died
+in that wipe and Gilgamesh did not, and the only difference was which one carried the Hammer.**
+
+**Put the Hammer on whatever you cannot afford to lose, not on whatever wants the +2/+0.** It
+auto-attaches every Equipment that enters anyway, so it is rarely the piece you are short of.
+(See game 3 for the limit of this: a mode naming *artifacts* destroys the Hammer itself.)
+
+**CORDALE HANDED THE COMMANDER BACK.** Log turn 26: **White Auracite** exiled Gilgamesh *"until this
+artifact leaves the battlefield."* Cordale then sacrificed White Auracite to their own **Oswald
+Fiddlebender** to tutor an artifact — which returned Gilgamesh **and re-triggered his enters
+ability** for another six-card Equipment dig. **Exile-until-it-leaves is a liability for its
+controller against their own sacrifice outlet.**
+
+**GILGAMESH'S DIG IS THE ENGINE AND HELM MULTIPLIES IT.** *"Whenever Gilgamesh enters **or attacks**,
+look at the top six cards of your library. You may put **any number** of Equipment cards from among
+them onto the battlefield."* Not one — any number, free, and Hammer of Nazahn attaches each on
+arrival. It triggers on enters *and* attacks, so **every Helm of the Host token digs another six.**
+By the final turn there were four Gilgamesh swinging: **24 cards seen, every Equipment free.**
+
+Sword of War and Peace, Sinew and Steel, Hearth and Home, Fire and Ice, Feast and Famine, Embercleave
+and Silver Shroud Costume all arrived off attack triggers rather than being cast.
+
+**Shadowspear's lifelink on that stack is what undid the Genji Glove damage:** 3 → 18 on own turn 11,
+13 → 28 → 34 on turn 12. **The deck out-healed a 21-power double striker.**
+
+**WHAT THIS GAME PROVES ABOUT THE DECK.** It can win with the commander's engine completely offline.
+Gilgamesh plus Hammer plus Helm is a second, independent axis that does not care about reaching power
+7 or about first-combat timing. **Do not treat a dead Tifa as a lost game.**
+
+**Forge's header says "Game Outcome: Turn 22"; the log body runs to turn 44.** `ceil(44/2) = 22`.
+Tenth consecutive confirmation of the halving rule.
+
+### Logged win — 2026-12-10, four-player pod, won on own turn 14 (log turn 45), 17m07s
+
+sleepy 1 — Melanie 0, Ralph Wimpball 0, Kevin 0. **The game that corrected the extra-combat
+formula**, and the best single line in any Tifa log: a **free Austere Command cast mid-combat off
+Buster Sword.**
+
+Seating was Melanie → Ralph Wimpball → Kevin → **sleepy**, so sleepy's turns were log turns 4, 8,
+12, 16, 20, 24, 28, 32, 35, 37, 39, 41, 43 and 45 — **own turn 14**.
+
+**DOUBLE STRIKE DOUBLES THE EXTRA COMBATS. THIS IS THE CORRECTION TO ENTRY 1.**
+
+Own turn 9 had **one** Tifa and **one** player being damaged, and still produced **three combat
+phases**. The reason is that **Embercleave was on Armored Skyhunter** — a 10-power unblockable
+double striker (Silver Shroud Costume) — so the first combat phase contained **two** combat-damage
+events, and Tifa's trigger fired on each:
+
+```
+Combat 1, FIRST STRIKE damage step : Skyhunter 10 → Melanie 26 → 16 → Tifa triggers → +1 combat
+Combat 1, REGULAR damage step      : Skyhunter 10 → Melanie 16 →  6 → Tifa triggers → +1 combat
+Combat 2                           : Melanie 6 → −4, dead
+Combat 3                           : Kevin 35 → 25 → 15
+```
+
+**The trigger keys on combat-damage events, not on opponents.** A combat phase holds up to two of
+them — the first-strike damage step and the regular damage step. So double strike on one attacker is
+worth as much as a second Tifa, and first strike on one creature alongside normal damage on another
+splits the first combat the same way. The corrected formula and table are in entry 1.
+
+**BUSTER SWORD CAST A FREE AUSTERE COMMAND IN THE MIDDLE OF COMBAT.**
+
+*"Whenever equipped creature deals combat damage to a player, draw a card, then you may cast a spell
+from your hand with mana value less than or equal to that damage without paying its mana cost."*
+
+At **10 damage per hit** that is a free spell of mana value 10 or less, **once per damage event** —
+and there were six damage events on own turn 9. It bought **Sol Ring**, then **sleepy's own Austere
+Command for nothing**, which wiped:
+
+| Destroyed by the free Austere Command | Owner |
+|---|---|
+| **Eleven Faerie Dragon tokens** | Melanie |
+| Imoen, Thalia Heretic Cathar, Loran of the Third Path, Aven Interrupter | Kevin |
+| Dragonlord's Servant | Melanie |
+| Dragon Tempest, Thorough Investigation, Folk Hero, Gift of Immortality | various |
+| Ardenn, Intrepid Archaeologist | **sleepy's own** |
+
+**A six-mana modal sweeper, free, resolved between two of your own combat phases, off a three-mana
+Equipment.** Buster Sword scales with the damage number, so the bigger the swing the bigger the
+free spell — plan the turn so the first connection is the largest one.
+
+**WHAT MADE IT CLOSE: ANCIENT GOLD DRAGON ROLLED WELL.** Log turn 33, Melanie's Ancient Gold Dragon
+connected and rolled a d20 for **eleven 1/1 Faerie Dragons**. Under **Dragon Tempest** each entering
+Dragon deals damage equal to her Dragon count, and one of those triggers hit **Ralph Wimpball for 15,
+killing him outright from 9.** sleepy was on 13 at that point. **Pointed the other way, that trigger
+was lethal.**
+
+**AUSTERE COMMAND NAMING ARTIFACTS IS THE MODE THAT BEATS THIS DECK.** On log turn 36 Kevin cast his
+own Austere Command choosing *destroy all artifacts* + *all creatures with mana value 4 or greater*
+and took **Tifa, Armored Skyhunter, Sol Ring, Buster Sword, Silver Shroud Costume, Embercleave,
+Hammer of Nazahn and Sword of the Animist** — the whole engine in one card.
+
+**Note the contrast with game 2, where Hammer of Nazahn saved Gilgamesh from the same spell.** It
+could not save anything here, because *"destroy all artifacts"* destroys **the Hammer itself**. The
+Hammer grants indestructible to the equipped *creature*, not to the Equipment. **The creature modes
+alone are survivable; the artifact mode is not.**
+
+sleepy rebuilt over five turns from an empty board — Thorin, Mountain-king, a fresh Tifa,
+Steelshaper's Gift into Helm of the Host, then Cloud, Ex-SOLDIER — and closed on own turn 14 with
+three Tifas and Cloud attacking Kevin for 17.
+
+**Forge's header says "Game Outcome: Turn 23"; the log body runs to turn 45.** `ceil(45/2) = 23`.
+Eleventh consecutive confirmation of the halving rule.
