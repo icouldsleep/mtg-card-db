@@ -248,6 +248,8 @@ Turn numbers are **sleepy's own turns**, derived from the seating rotation, not 
 | 1 | 2026-12-08 | **W** | 7 | 23m51s | **Three combat phases on one turn** — Tifa + Helm of the Host. Brody to 21 commander damage, other two to −10 and −3 |
 | 2 | 2026-12-08 (2nd) | **W** | 12 | 52m52s | **Won from 3 life** with Tifa's engine never once online. Gilgamesh + Hammer of Nazahn through an Austere Command |
 | 3 | 2026-12-10 | **W** | 14 | 17m07s | **Double strike doubles the extra combats** — Embercleave on Armored Skyhunter; free Austere Command off Buster Sword |
+| 4 | 2026-12-10 (2nd) | **W** | 8 | 20m11s | **Seven combat phases; melee stacks across them** — a bare Helm token ended the turn at 15 power with no Equipment |
+| 5 | 2026-12-11 | **W** | 10 | 31m44s | **Won after Farewell exiled the entire board** — Aettir and Priwen rebuild, Tifa for 36, 36 and 37 on three straight turns |
 
 ### Logged win — 2026-12-08, four-player pod, won on own turn 7 (log turn 25), 23m51s
 
@@ -303,6 +305,17 @@ of extra combats**, and so does first strike on one attacker alongside normal da
 **This makes Embercleave the best Equipment in the deck for the engine, by a distance** — not for
 its +1/+1 but because double strike splits the first combat into two damage events and doubles
 every extra combat that comes out of it. Game 3 got three combats out of a single Tifa this way.
+
+**MELEE STACKS ACROSS THE EXTRA COMBATS — ADDED 2026-12-10, see game 4.** Every extra combat phase is
+a fresh *"whenever this creature attacks,"* so melee triggers again and each bonus lasts **until end
+of turn**. The extra combats are not just more swings, they are progressively bigger ones. In game 4
+a bare Helm token with **no Equipment on it at all** went 7 -> 10 -> 12 -> 14 -> **15 power** across
+five combats on melee alone. **Count the whole turn's damage as escalating, not flat.**
+
+**And melee is what turns the engine on in the first place.** Attacking **all three** opponents puts a
+4/4 Tifa or Helm token at exactly **7 power** — the trigger threshold — with zero Equipment. Attacking
+two gives 6, one short, and nothing happens. Game 4 proved both halves of that on consecutive turns.
+**Never focus a single player with the first combat.**
 
 **A Tifa does not have to attack, or even be the creature dealing the damage, to contribute a
 trigger.** The ability reads *"one or more creatures **you control** with power 7 or greater"* — so
@@ -495,3 +508,156 @@ three Tifas and Cloud attacking Kevin for 17.
 
 **Forge's header says "Game Outcome: Turn 23"; the log body runs to turn 45.** `ceil(45/2) = 23`.
 Eleventh consecutive confirmation of the halving rule.
+
+### Logged win — 2026-12-10 (2nd game), four-player pod, won on own turn 8 (log turn 30), 20m11s
+
+sleepy 1 — Melanie 0, Ralph Wimpball 0, Kevin 0. Seating was Melanie -> Ralph -> Kevin -> **sleepy
+4th**, so sleepy's turns were log turns 4, 8, 12, 16, 20, 24, 28 and then 30 once Ralph and Kevin
+died and the rotation collapsed to two players — **own turn 8**.
+
+Melanie was Orzhov lifegain/extort behind **Teysa, Envoy of Ghosts**; Ralph was Azorius fliers and
+draw; Kevin was Boros with **Combat Calligrapher**.
+
+**MELEE STACKS ACROSS THE EXTRA COMBATS. THIS IS THE DECK'S REAL DAMAGE CURVE.**
+
+Every extra combat phase is a fresh "whenever this creature attacks," so **melee triggers again and
+each bonus lasts until end of turn.** The extra combats are not just more swings, they are
+progressively bigger ones. Log turn 28 ran **seven combat phases** and every damage number in the
+log is accounted for exactly:
+
+| Combat | Opponents attacked | Melee total | Tifa (438), no gear | Tifa (475), gear from c4 | Result |
+|---|---|---|---|---|---|
+| 1 | 3 | +3 | **7** | **7** | 475 -> 7 Ralph, 100 -> 10 Kevin; **6 extra combats banked** |
+| 2 | 3 | +6 | 10 | 10 | 438 kills Baeloth with 10; 100 -> 13 Melanie |
+| 3 | 2 | +8 | 12 | 12 | 438's 12 + 488's 9 = **Kevin 13 -> −8** |
+| 4 | 2 | +10 | 14 | 17 | **Ralph 10 -> −9** |
+| 5 | 1 | +11 | **15** | **18** | 13 trampled through five blockers; **Melanie 14 -> 1** |
+| 6 | 1 | +12 | 16 | — | chump-blocked by Teysa and a Spirit |
+| 7 | — | — | — | — | empty; nothing left worth sending |
+
+**Tifa (438) was a bare Helm token with zero Equipment on it all turn and finished at 15 power.**
+That is melee alone. Tifa (475) matched it plus +3 from Shadowspear and Sword of Forge and Frontier.
+
+**ATTACKING ALL THREE OPPONENTS IS THE WHOLE TRIGGER. THIS GAME PROVED IT BOTH WAYS.**
+
+- **Own turn 6 (log turn 24): attacked TWO opponents.** Tifa and one Helm token, melee +2, so Tifa
+  connected with Kevin for **6 — one short of 7.** Zero triggers, zero extra combats. An entire
+  engine turn thrown away for one point of power.
+- **Own turn 7 (log turn 28): attacked THREE.** Both Tifas hit **exactly 7** off melee alone, with no
+  Equipment needed, and banked six extra combats.
+
+**Spread the attack across all three opponents. Never focus one player on the first combat.**
+
+The formula was exact: 1 + (3 Tifa abilities) × (2 qualifying damage events) = **7 combat phases**,
+and the log shows six "Additional Beginning of Combat" markers. Melanie was *not* a qualifying event
+in combat 1 — the only thing that reached her was a 2/1 Inkling token.
+
+**HELM OF THE HOST FIRES AT THE BEGINNING OF *EVERY* COMBAT PHASE, EXTRA ONES INCLUDED.** Log turn 28
+produced Tifa tokens 475, 488, 510 and 520 — four new bodies in one turn. The Tifa count snowballs
+mid-turn, which multiplies the untap triggers in later combats, though not the combat count: the
+intervening-if caps that at whatever the first phase generated.
+
+**KEVIN'S COMBAT CALLIGRAPHER WORKED FOR SLEEPY.** Its Inkling tokens enter under the **attacking**
+player's control, so every attack handed sleepy free 2/1 fliers already attacking — and each one
+triggered **Aura Shards**. Bronze Walrus, Omen of the Sea, Revenge of Ravens, Smuggler's Share, Noble
+Heritage and Melanie's Arcane Signet all died to it. An opponent's punisher card became sleepy's
+removal engine.
+
+**TEYSA, ENVOY OF GHOSTS IS THE HARDEST BLOCKER IN THE POD FOR THIS DECK.** Vigilance plus protection
+from creatures means she blocks every single combat, takes no damage from Tifa, and deals 4 back —
+she walled Tifa (438) in four separate combats. Her other half, *"whenever a creature deals combat
+damage to you, destroy that creature,"* **destroyed the real Tifa (100)** the moment it connected in
+combat 2, plus tokens 475, 488 and 510. **The deck won five more combats on tokens after the
+commander died.**
+
+**The answer to her is trample, not more power.** Shadowspear pushed 13 past five blockers in combat
+5, and its lifelink took sleepy from **18 to 68** over the turn.
+
+Ralph's Time Wipe on log turn 18 hit nothing — Tifa did not come down until turn 20.
+
+**Forge's header says "Game Outcome: Turn 15"; the log body runs to turn 30.** `ceil(30/2) = 15`.
+Twelfth consecutive confirmation of the halving rule.
+
+### Logged win — 2026-12-11, four-player pod, won on own turn 10 (log turn 36), 31m44s
+
+sleepy 1 — Melanie 0, Ralph Wimpball 0, Kevin 0. Seating was Ralph -> Kevin -> **sleepy 3rd** ->
+Melanie, so sleepy's turns were log turns 3, 7, 11, 15, 19, 23, 27, 31, then 34 and 36 as the
+rotation collapsed — **own turn 10**, the longest Tifa game by turns so far.
+
+Ralph was Azorius artifacts/Doctor Who (Inspiring Statuary, Sarah Jane Smith, Clue tokens); Kevin was
+Azorius control with Elminster; Melanie was Selesnya tokens with **Arasta of the Endless Web** and
+**Champion of Lambholt**, later adding Doubling Season, Anointed Procession and Felidar Retreat.
+
+**RALPH'S FAREWELL TOOK THE ENTIRE BOARD ON LOG TURN 25 AND THE DECK STILL WON.**
+
+All four modes. Exiled: **Tifa, five Cloud, Midgar Mercenary tokens, Kodama of the West Tree, Red
+XIII, Lightning Army of One, Birds of Paradise, Silver Shroud Costume, Shadowspear, Hammer of Nazahn,
+Helm of the Host, Sword of Forge and Frontier and Sol Ring** — with no graveyard left to rebuild
+from. Kevin followed with **Hour of Reckoning** the next turn into an already-empty board.
+
+sleepy rebuilt from zero and **killed all three opponents in three swings on three consecutive
+turns.** This is the second logged game (with game 2) where the deck won after losing everything.
+
+**AETTIR AND PRIWEN IS A SECOND, SEPARATE KILL CONDITION, AND THE MATH IS EXACT.**
+
+> *Equipped creature has **base** power and toughness X/X, where X is your life total.*
+
+It does not add, it **overwrites** — the 4/4 disappears and every other Equipment stacks on top of
+your life total. Verified to the point three times in one game:
+
+| Own turn | Life | Aettir base | Commander's Plate | Buster Sword | Sword of Hearth and Home | Other | **Total** | Result |
+|---|---|---|---|---|---|---|---|---|
+| 8 (log 31) | 26 | 26 | +3 | +3 | +2 | +1 Aetherspark counter, +1 melee | **36** | Melanie 16 -> **−20** |
+| 9 (log 34) | 27 | 27 | +3 | +3 | +2 | +1 melee | **36** | Kevin 34 -> **−2** |
+| 10 (log 36) | 28 | 28 | +3 | +3 | +2 | +1 melee | **37** | Ralph 17 -> **−31** |
+
+Turn 36's total was **48** — Tifa 37, Aerith 7, Armored Skyhunter 4. Aerith's 7 is her 3/5 base plus
+**both** Sword of War and Peace *and* Firion's token copy of it, +2/+2 each.
+
+**YOUR LIFE TOTAL IS YOUR DAMAGE.** At 26 life Tifa swings for 36 with a single opponent attacked and
+one counter. **Do not pay life casually or chump-block with Aettir out** — every point lost comes
+straight off the clock. Karplusan Forest and Brushland each cost 1 power per activation.
+
+**The flip side: because it sets *base* P/T, a Helm of the Host copy of an Aettir-equipped Tifa is
+still a plain 4/4.** Copies do not copy the Equipment. Aettir is for the one real swing, not for
+building a token army.
+
+**SWORD OF HEARTH AND HOME EXILED SLEEPY'S OWN TIFA.**
+
+On log turn 31, right after the 36-point hit, its trigger — *"exile **up to one** target creature you
+own, then search your library for a basic land card, put both onto the battlefield"* — pointed at
+**Tifa herself.** She returned with the land, but as a brand-new object: **no Equipment attached and
+no haste.** That is exactly why log turn 31's extra combat was empty. The extra combat was earned and
+there was nothing able to attack in it.
+
+**It is "up to one," so it can be declined. With Tifa loaded, decline it or point it elsewhere.** On
+log turn 34 it hit Firion instead and Tifa kept swinging. Only blink a creature whose ETB you
+actually want back.
+
+**CLOUD, MIDGAR MERCENARY DOUBLES EQUIPMENT TRIGGERS — THIS IS WHY THE EARLY GAME SNOWBALLED.**
+
+> *As long as Cloud is equipped, if a triggered ability of Cloud or an Equipment attached to it
+> triggers, that ability triggers an additional time.*
+
+With the Helm equipped to **Cloud** rather than Tifa, the log shows **two** Helm of the Host triggers
+every combat phase — two Cloud tokens per phase, each one's ETB tutoring another Equipment — plus
+doubled Sword of Forge and Frontier triggers (two exile-two-and-play per connection) and doubled
+Hammer of Nazahn attach triggers. By log turn 23 there were six Clouds on the board.
+
+**Equip the Helm to Cloud, not to Tifa, when the goal is the token engine.** Equip it to Tifa when
+the goal is extra combats.
+
+**FORGE ANEW IS WHAT MAKES THESE TURNS PHYSICALLY POSSIBLE.** First equip each turn costs {0}, and
+equip abilities work at instant speed during your turn. Log turn 31 moved **five** Equipment onto
+Tifa in a single main phase.
+
+**BUSTER SWORD AT 36 DAMAGE FREE-CASTS ANYTHING IN THE DECK.** Aerith, Last Ancient on log turn 31,
+Aura Shards on log turn 34. The mana-value cap is the damage number, so it is effectively no cap once
+Aettir is online.
+
+**The formula held again on log turn 23:** one Tifa ability × one qualifying damage event (Ralph for
+7 off Cloud) = one extra combat, two total. In the second combat the trigger fired again (Melanie for
+7) and added nothing, because it was not the first combat phase.
+
+**Forge's header says "Game Outcome: Turn 18"; the log body runs to turn 36.** `ceil(36/2) = 18`.
+Thirteenth consecutive confirmation of the halving rule.
