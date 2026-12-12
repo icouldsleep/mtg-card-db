@@ -68,6 +68,10 @@ Shadowspear — +1/+1, trample, lifelink. **{1}: opponents' permanents lose hexp
 ## Protection (8)
 Clever Concealment — Convoke instant. **Phase out any number of your nonland permanents — takes attached Equipment with them.** The premier wipe-dodge, and convoke makes it near-free on a wide board.
 Commander's Plate — +3/+3 and protection from every color **outside** your commander's identity = blue and black.
+  - **IT MAKES EVERY BLUE OR BLACK CREATURE AN ILLEGAL BLOCKER.** Protection from a color means it *cannot be blocked* by creatures of that color. Game 6: Duba's **Progenitus** ({W}{U}{B}{R}{G}) sat on the battlefield and could never block Tifa, and nor could Falthis, Eradicator Valkyrie or Ravos. This is not evasion the AI declined to use — the block is forbidden.
+  - **It also stops blue and black removal targeting her** — a {W}{B} Despark cannot be cast at her.
+  - **Protection covers Damage, Enchant/Equip, Block, Target — nothing else.** Untargeted mass destruction goes straight through, **Ruinous Ultimatum included** despite being a black spell. Red and green removal and white sweepers are unaffected.
+  - In Naya this is protection from the two colors holding most of the format's interaction. **What it leaves open is big white, red or green blockers** — that is Silver Shroud Costume's job.
 Gift of Immortality — Aura. **Does NOT work on tokens** — never on a Helm copy, a Barret Rebel, or a Chishiro Spirit.
 Halvar, God of Battle — **CREATURE.** Equipped/enchanted creatures have **DOUBLE STRIKE**; reattach an Aura or Equipment each combat.
 Hammer of Nazahn — **attaches ANY Equipment free as it enters**; +2/+0 and indestructible.
@@ -79,6 +83,7 @@ Sword of War and Peace — +2/+2, pro red/white; damage = their hand size, life 
 **Aettir and Priwen** — base P/T X/X where X is **your life total**.
   - **⭐ THE LINE: user equipped this on BIRDS OF PARADISE turn 3 and swung for 37 flying.** Birds is the earliest legal body and has flying; at full life that's an unanswerable turn-3 threat.
   - **RISK: it shrinks as you take damage.** X updates continuously; damage stays marked until end of turn.
+  - **⭐ SWORD OF WAR AND PEACE FEEDS IT MID-TURN.** Its trigger gains 1 life per card in **your** hand, and X updates continuously, so every connection makes the next swing bigger. Game 6: 22 damage, gain 2, then **25** in the extra combat. **Hold cards in hand when both are on Tifa.** Any lifelink source does this too.
   - **ANTI-SYNERGY WITH SEPHIROTH** — both SET base P/T, so the later timestamp wins. Sephiroth's 7/5 OVERWRITES the 40/40. Re-attach with Ardenn/Halvar/Bruenor afterward.
 Embercleave — Flash, costs {1} less per attacking creature, attaches free on entry, double strike + trample.
 Sephiroth, Fallen Hero — on attack, each MODIFIED creature has base P/T **7/5**. Self-recurs by saccing a modified creature.
@@ -250,6 +255,7 @@ Turn numbers are **sleepy's own turns**, derived from the seating rotation, not 
 | 3 | 2026-12-10 | **W** | 14 | 17m07s | **Double strike doubles the extra combats** — Embercleave on Armored Skyhunter; free Austere Command off Buster Sword |
 | 4 | 2026-12-10 (2nd) | **W** | 8 | 20m11s | **Seven combat phases; melee stacks across them** — a bare Helm token ended the turn at 15 power with no Equipment |
 | 5 | 2026-12-11 | **W** | 10 | 31m44s | **Won after Farewell exiled the entire board** — Aettir and Priwen rebuild, Tifa for 36, 36 and 37 on three straight turns |
+| 6 | 2026-12-12 | **W** | 13 | **2h51m28s** | **Longest game in the repo.** Grind through five sweepers; killed Lesphares on 21 commander damage at 11 life. Commander's Plate made Progenitus an illegal blocker |
 
 ### Logged win — 2026-12-08, four-player pod, won on own turn 7 (log turn 25), 23m51s
 
@@ -316,6 +322,15 @@ five combats on melee alone. **Count the whole turn's damage as escalating, not 
 4/4 Tifa or Helm token at exactly **7 power** — the trigger threshold — with zero Equipment. Attacking
 two gives 6, one short, and nothing happens. Game 4 proved both halves of that on consecutive turns.
 **Never focus a single player with the first combat.**
+
+**BUT THE MULTIPLIER COUNTS 7-POWER ATTACKERS, NOT ATTACKERS — ADDED 2026-12-12, see game 6.** A
+creature under 7 power can attack a second opponent and it adds **no** damage event. Game 6 ran two
+combats on every big turn because Tifa was the only 7+ body on the board; Nazahn (5/4), Astor (4/4)
+and Codsworth (2/3) attacking alongside her changed nothing. **The two builds pull against each
+other:** Aettir and Priwen gives one enormous creature (one event, two combats, 25 a swing), Helm of
+the Host gives many 7-power bodies (many events, many combats) — and a Helm copy of an
+Aettir-equipped Tifa is still a plain 4/4, because copies do not copy Equipment. **Pick a lane for
+the turn.**
 
 **A Tifa does not have to attack, or even be the creature dealing the damage, to contribute a
 trigger.** The ability reads *"one or more creatures **you control** with power 7 or greater"* — so
@@ -661,3 +676,132 @@ Aettir is online.
 
 **Forge's header says "Game Outcome: Turn 18"; the log body runs to turn 36.** `ceil(36/2) = 18`.
 Thirteenth consecutive confirmation of the halving rule.
+
+### Logged win — 2026-12-12, four-player pod, won on own turn 13 (log turn 47), 2h51m28s
+
+sleepy 1 — Peri'el 0, Duba 0, Lesphares 0. Seating was **sleepy first** -> Peri'el -> Duba ->
+Lesphares, so sleepy's turns were log turns 1, 5, 9, 13, 17, 21, 25, 29, 33, 37, 41, 45 and 47 —
+**own turn 13**.
+
+**At 2h51m28s this is the longest logged game across every deck in the repo**, past Queza's
+2h40m38s. A genuine grind: thirteen own turns, Tifa cast **three separate times**, and sleepy chipped
+from 40 down to 14 life before the deck ever threatened anybody.
+
+Peri'el was Mardu Equipment on the **Akiri, Line-Slinger + Falthis, Shadowcat Familiar** partner pair;
+Duba was five-colour goodstuff (Progenitus, Timeless Lotus, Door to Nothingness, Rafiq of the Many,
+Mirari's Wake); Lesphares was Orzhov Angels and Clerics behind **Ravos, Soultender**.
+
+**LESPHARES DIED TO 21 COMMANDER DAMAGE, NOT LIFE LOSS — THEY FINISHED ON 11 LIFE.** Tifa connected
+with them twice: **18** on own turn 11 and **12** on own turn 13, for **30 commander damage**. Second
+Tifa game won this way (game 1 was the first). Worth remembering when a player is at a life total you
+cannot burn through: **Tifa only needs 21 across the whole game, not in one turn.**
+
+**FIVE PIECES OF REMOVAL HIT THIS BOARD AND THE DECK STILL WON.**
+
+| Log turn | Spell | Took |
+|---|---|---|
+| 20 | **Despark** (Lesphares) | Tifa, exiled |
+| 22 | **Ruinous Ultimatum** (Peri'el) | two Cloud, Ex-SOLDIERs, Helm of the Host, Stoneforge Mystic, Sword of the Animist — plus Duba's and Lesphares' whole boards |
+| 28 | **Cleansing Nova** (Lesphares) | Helm of the Host **and Forge Anew** |
+| 31 | **Blasphemous Act** (Duba) | Tifa and both Thorins |
+| 46 | **Invoke the Divine** (Lesphares) | Aettir and Priwen |
+
+Clever Concealment was cast in response to the Invoke but the log shows it phasing out nothing
+relevant, so Aettir died anyway. **Ruinous Ultimatum also destroyed Duba's Door to Nothingness** —
+an opponent's sweeper answered a "target player loses the game" button.
+
+**SWORD OF WAR AND PEACE FEEDS AETTIR AND PRIWEN INSIDE THE SAME TURN. THIS IS NEW.**
+
+Its trigger gains you **1 life per card in your hand**, and Aettir's base P/T tracks your life total
+continuously — so every connection makes the *next* swing bigger. Own turn 12, both on Tifa, sleepy
+at 14 life:
+
+| | Life / Aettir base | Commander's Plate | Hammer of Nazahn | Sword of War and Peace | Melee | **Power** | Hit |
+|---|---|---|---|---|---|---|---|
+| Combat 1 | 14 | +3 | +2 | +2 | +1 | **22** | Duba 21 -> **−1** |
+| Combat 2 | **16** | +3 | +2 | +2 | +2 | **25** | Peri'el 19 -> **−6** |
+
+**Cards in hand convert directly into power on the next swing. Hold them when both are on Tifa.**
+Own turn 11 was the same engine without the Sword: base 14 + 3 Plate + 1 melee = **18** into
+Lesphares, then +1 melee = **19** into Duba.
+
+**COMMANDER'S PLATE MADE PROGENITUS AN ILLEGAL BLOCKER. THIS IS THE BIG RULES FIND.**
+
+Duba had **Progenitus** — a 10/10 with protection from everything — on the battlefield from log turn
+40 and never blocked Tifa with it. **That was not the Forge AI being passive; the block was
+forbidden.** Progenitus's own protection only stops things from blocking, targeting, damaging or
+enchanting *Progenitus*. The illegality came from **sleepy's** side:
+
+> Commander's Plate — *equipped creature has protection from each color that's **not** in your
+> commander's color identity.*
+
+Tifa's identity is **{G}{R}{W}**, so the Plate grants **protection from blue and black**, and a
+creature with protection from blue cannot be blocked by a blue creature. Progenitus is
+**{W}{U}{B}{R}{G}** — blue *and* black. The Plate went on at log turn 37; Progenitus landed turn 40.
+
+**It locked out every blue or black creature in the pod:**
+
+| Blocker | Colors | Could block Tifa? |
+|---|---|---|
+| Progenitus | W **U B** R G | **No** |
+| Falthis, Shadowcat Familiar | **B** | **No** |
+| Eradicator Valkyrie | **B** | **No** |
+| Ravos, Soultender | W **B** | **No** |
+| Righteous Valkyrie / Angelic Page / Aven Trailblazer | W | Yes |
+
+Lesphares' white fliers were the only legal blockers left, which is exactly why they chumped Astor,
+Nazahn and Codsworth on the last turn and waved Tifa through.
+
+**The Plate also stops blue and black removal from targeting her** — the Despark that exiled Tifa on
+log turn 20 is a *black* spell and could not have been cast at her with the Plate on.
+
+**Where it does nothing:** protection covers **D**amage, **E**nchant/Equip, **B**lock and **T**arget.
+Blasphemous Act is red and does not target. **Ruinous Ultimatum is a black spell but does not target
+either** — *destroy all nonland permanents* goes straight through protection. Cleansing Nova and
+Invoke the Divine are white and were aimed at Equipment, not at her.
+
+**In Naya, the Plate is protection from the two colours that hold most of the format's interaction.**
+It leaves her exposed only to big white, red or green blockers — which is where Silver Shroud Costume
+earns its slot, not against Progenitus.
+
+**THE MULTIPLIER NEEDS MULTIPLE 7-POWER ATTACKERS, NOT JUST MULTIPLE ATTACKERS.**
+
+Own turns 11 and 12 each produced exactly **two** combat phases — one Tifa, one qualifying damage
+event. The ceiling never moved, because Tifa was the only creature over 7 power all game. **Nazahn at
+5/4, Astor at 4/4 and Codsworth at 2/3 can attack, but they add no damage events.** Compare game 4,
+where three 7-power Tifas across three opponents banked six extra combats.
+
+**This is the real tension between the deck's two builds.** Aettir and Priwen makes **one** enormous
+creature: one damage event, two combats, but 25 damage a swing. Helm of the Host makes **many**
+7-power bodies: many events, many combats, but a Helm copy of an Aettir-equipped Tifa is still a plain
+4/4, because copies do not copy Equipment. **Pick a lane for the turn: one huge hit, or a wide board
+of 7s.**
+
+**THREE CARDS DID THE QUIET WORK.**
+
+**Nazahn, Revered Bladesmith is a one-card package.** Its ETB revealed Hammer of Nazahn and put it
+**straight onto the battlefield** (the named-card clause), the Hammer's own trigger attached itself to
+Tifa for +2/+0 and indestructible, and Nazahn's attack trigger **tapped a blocker on every single
+swing** — Mossborn Hydra, then Falthis, then Eradicator Valkyrie. That is why a lone Tifa connected
+three times unblocked.
+
+**Codsworth, Handy Helper replaced Forge Anew after Cleansing Nova took it.** `{T}: attach target Aura
+or Equipment you control to target creature you control` is a free equip every turn with no mana, and
+it is what put Commander's Plate (log turn 37) and then Aettir and Priwen (log turn 41) onto Tifa. It
+also gave Tifa **ward {2}** for the back half of the game.
+
+**Thorin, Mountain-king + Helm of the Host is repeatable creature removal.** Log turn 25: Forge Anew
+returned the Helm from the graveyard, Thorin's ETB attached it to himself, then at beginning of combat
+the Helm made a Thorin token — **whose own ETB re-attached the Helm to itself and dealt 3 damage,
+killing Loyal Apprentice.** Each new token re-triggers the attach and the damage, so it is a free
+3-point ping at a creature every combat.
+
+**MISSED LINE: AKIRI'S {W} ABILITY BEATS DEATHTOUCH.** On own turn 9, Akiri, Fearless Voyager (3/3 and
+5/5 with Sword of War and Peace) attacked into Peri'el and was blocked by Falthis, a 2/2 with
+deathtouch, and died. Akiri's own ability — *"{W}: You may unattach an Equipment from a creature you
+control. If you do, tap that creature and it gains indestructible until end of turn"* — **answers
+that block for one white mana.** Indestructible stops deathtouch, and **tapping an already-attacking
+creature does not remove it from combat.** The Equipment can be re-attached afterwards.
+
+**Forge's header says "Game Outcome: Turn 24"; the log body runs to turn 47.** `ceil(47/2) = 24`.
+Fourteenth consecutive confirmation of the halving rule.
