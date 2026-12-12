@@ -74,6 +74,7 @@ Commander's Plate — +3/+3 and protection from every color **outside** your com
   - In Naya this is protection from the two colors holding most of the format's interaction. **What it leaves open is big white, red or green blockers** — that is Silver Shroud Costume's job.
 Gift of Immortality — Aura. **Does NOT work on tokens** — never on a Helm copy, a Barret Rebel, or a Chishiro Spirit.
 Halvar, God of Battle — **CREATURE.** Equipped/enchanted creatures have **DOUBLE STRIKE**; reattach an Aura or Equipment each combat.
+  - **⭐ HE IS A SECOND EMBERCLEAVE FOR THE ENGINE.** Double strike splits the first combat into two damage events, so it **doubles the extra combats** (see game 3). **Highest-value card in the deck to protect.** Game 8 lost the game-winning turn to this: Halvar was out log turns 27-33, Tifa died turn 25 and returned turn 35 — **they missed each other by one turn**, and a 13-power Tifa got one extra combat instead of two.
 Hammer of Nazahn — **attaches ANY Equipment free as it enters**; +2/+0 and indestructible.
 Heroic Intervention — hexproof AND indestructible for all your permanents.
 Silver Shroud Costume — Flash. ETB attach free + shroud. Equipped creature **can't be blocked**.
@@ -93,6 +94,7 @@ Ardenn, Intrepid Archaeologist — **reattach ANY number of Auras and Equipment 
 Birds of Paradise — flying, any color. **Best early Aettir carrier.**
 Bloom Tender — one mana of each color among your permanents.
 Bruenor Battlehammer — +2/+0 per Equipment attached; **one free equip per turn.**
+  - **⭐ STACKS WITH AETTIR AND PRIWEN INTO A SECOND KILL ENGINE: power = life total + 2 per Equipment + each Equipment's own bonus.** Game 7 hit for **42, 39, 39** on three straight turns at 38 and 32 life. With Bruenor out, **every Equipment is worth +2/+0 more than its own text** — Umezawa's Jitte, which grants no static bonus at all, contributes +2/+0.
 Codsworth, Handy Helper — **CREATURE (Artifact Creature).** Commanders have **ward {2}**. {T}: {W}{W} for Aura/Equipment **spells only** (cannot pay equip costs). {T}: attach, sorcery speed. **Abilities 2 and 3 compete for the tap.**
 Kodama of the West Tree — Reach. Modified creatures have **trample**; fetch a basic on damage.
 Nature's Lore — fetch a Forest card **untapped**. (User had a duplicate; removed.)
@@ -102,6 +104,7 @@ Sol Ring — the deck's **only pure mana rock**.
 Sword of Feast and Famine — pro black/green; on damage they discard and **you untap all lands**. **Do NOT add Aggravated Assault** (infinite combats).
 Sword of Forge and Frontier — pro red/green; exile top two playable + **extra land drop**.
 Sword of Hearth and Home — pro green/white; **blink a creature** + fetch a basic.
+  - **The blink is "up to one" — DECLINE IT or aim it carefully.** Game 5: it exiled sleepy's own loaded Tifa, which came back with **no Equipment and no haste** and wasted the extra combat. Game 8: it hit **Astor** and re-triggered his dig for a second Equipment. **Point it at a creature whose ETB you want again (Astor, Nazahn, Cloud), never at the equipped creature.**
 Sword of the Animist — +1/+1, fetch a basic on attack.
 The Reaver Cleaver — +1/+1 trample; **Treasures equal to damage dealt**.
 
@@ -115,6 +118,7 @@ Red XIII, Proud Warrior — Vigilance, trample; grants both to other modified cr
 ## Removal (7)
 **Aura Shards** *(GAME CHANGER)* — whenever a creature you control enters, destroy an artifact or enchantment.
 Austere Command — choose two. **Two modes hurt you badly** (destroy all artifacts kills your gear). Safe config is usually enchantments + one creature bracket.
+  - **IT IS THE CARD THAT ACTUALLY BEATS THIS DECK, AND IT IS ALWAYS THE ARTIFACT MODE.** Two for two in the logs: game 3 (Kevin took Tifa, Skyhunter, Sol Ring, Buster Sword, Silver Shroud Costume, Embercleave, Hammer of Nazahn and Sword of the Animist in one card) and game 7 (Peri'el took both Stoneforge Mystics, Bloom Tender, Ardenn and Helm of the Host). **Hammer of Nazahn cannot stop it** — *destroy all artifacts* destroys the Hammer itself; it grants indestructible to the equipped creature, not to the Equipment. Clever Concealment and Heroic Intervention are the real answers.
 Chaos Warp
 Sword of Sinew and Steel — pro black/red; destroy a planeswalker and an artifact on damage.
 Swords to Plowshares
@@ -256,6 +260,8 @@ Turn numbers are **sleepy's own turns**, derived from the seating rotation, not 
 | 4 | 2026-12-10 (2nd) | **W** | 8 | 20m11s | **Seven combat phases; melee stacks across them** — a bare Helm token ended the turn at 15 power with no Equipment |
 | 5 | 2026-12-11 | **W** | 10 | 31m44s | **Won after Farewell exiled the entire board** — Aettir and Priwen rebuild, Tifa for 36, 36 and 37 on three straight turns |
 | 6 | 2026-12-12 | **W** | 13 | **2h51m28s** | **Longest game in the repo.** Grind through five sweepers; killed Lesphares on 21 commander damage at 11 life. Commander's Plate made Progenitus an illegal blocker |
+| 7 | 2026-12-12 (2nd) | **W** | 9 | **10m02s** | **Fastest game logged.** Tifa won without ever attacking — cast on the final turn, never declared. Bruenor + Aettir hit for 42/39/39 |
+| 8 | 2026-12-12 (3rd) | **W** | 11 | 18m45s | **Two opponents killed by 21 commander damage on positive life.** Five-Sword pile, no Aettir; Halvar and Tifa missed each other by one turn |
 
 ### Logged win — 2026-12-08, four-player pod, won on own turn 7 (log turn 25), 23m51s
 
@@ -805,3 +811,165 @@ creature does not remove it from combat.** The Equipment can be re-attached afte
 
 **Forge's header says "Game Outcome: Turn 24"; the log body runs to turn 47.** `ceil(47/2) = 24`.
 Fourteenth consecutive confirmation of the halving rule.
+
+### Logged win — 2026-12-12 (2nd game), four-player pod, won on own turn 9 (log turn 33), 10m02s
+
+sleepy 1 — Peri'el 0, Duba 0, Lesphares 0. Seating was Duba -> Lesphares -> **sleepy 3rd** ->
+Peri'el, so sleepy's turns were log turns 3, 7, 11, 15, 19, 23, 27, then 30 and 33 once Peri'el died
+— **own turn 9**. **At 10m02s this is the fastest Tifa game logged**, past game 3's 17m07s.
+
+Peri'el was a mono-white do-nothing deck that cast one Austere Command; Duba was Boros Equipment on
+**Bruse Tarl + Kediss**; Lesphares was Orzhov shadow creatures and Shadowborn Apostles.
+
+**TIFA WON THIS GAME WITHOUT EVER ATTACKING. SHE WAS CAST ON THE FINAL TURN.**
+
+Tifa came down on log turn 33 with no haste and was never declared as an attacker. **Bruenor
+Battlehammer** hit Duba for 39, and *that* triggered her ability — *"whenever one or more creatures
+**you control** with power 7 or greater deal combat damage to a player"* — granting the additional
+combat phase in which Bruenor swung again and killed Lesphares.
+
+The file already notes she need not attack or deal the damage herself. **This is the first logged game
+where that is the entire win, and the most extreme form of it: a summoning-sick Tifa, cast that turn,
+did nothing but exist and still converted a 7-power connection into an extra combat.** Treat her as a
+combat-phase generator that happens to be a creature, not as the attacker.
+
+**BRUENOR BATTLEHAMMER x AETTIR AND PRIWEN IS A SECOND COMPLETE KILL ENGINE.**
+
+> Bruenor Battlehammer — *Each creature you control gets **+2/+0 for each Equipment attached to it.***
+
+Stacked on Aettir setting base P/T to your life total:
+**power = life total + 2 per Equipment attached + each Equipment's own bonus.** Exact three times:
+
+| Own turn | Life | Aettir base | Equipment on Bruenor | Bruenor (+2 each) | Cleaver | **Power** | Result |
+|---|---|---|---|---|---|---|---|
+| 7 (log 27) | 38 | 38 | Aettir, Jitte | +4 | — | **42** | Peri'el 36 -> **−6** |
+| 8 (log 30) | 32 | 32 | + The Reaver Cleaver | +6 | +1 | **39** | Duba 42 -> **3** |
+| 9 (log 33) | 32 | 32 | same three | +6 | +1 | **39** | Duba 3 -> **−36**, Lesphares 32 -> **−11** |
+
+**This inverts the game 6 lesson.** There, each Equipment was worth only what it printed. **With
+Bruenor out, every Equipment is worth +2/+0 more than its own text** — Umezawa's Jitte, which grants
+no static bonus at all, was contributing +2/+0.
+
+**THE REAVER CLEAVER PAID FOR THE ENTIRE FINAL TURN.** Its *"create that many Treasure tokens"*
+triggered on a 39-damage connection, so **39 Treasures.** That is how Cloud Ex-SOLDIER, Tifa *and*
+Puresteel Paladin all came down on log turn 33 off four Treasures and two lands. **Put the Cleaver on
+whatever is already enormous — it converts one big hit into two turns of mana.**
+
+**UMEZAWA'S JITTE WAS REMOVAL, NOT A PUMP.** Two charge counters per connection, spent on the
+**-1/-1** mode rather than +2/+2. It killed **Kediss, Emberclaw Familiar twice** and two Shadowborn
+Apostles. Killing Kediss was the right target — *"whenever a commander you control deals combat damage
+to an opponent, it deals that much damage to each other opponent"* is how Lesphares got chipped from
+40 to 32 without anyone attacking them.
+
+**Mechanical note: the Jitte's modes target, so ward taxes every activation.** Kediss had **ward {2}**
+from Brotherhood Regalia and the log shows a Mountain and a Forest tapped to pay it.
+
+**AUSTERE COMMAND NAMING ARTIFACTS, AGAIN.** Peri'el's log turn 20 Command chose *destroy all
+artifacts* + *all creatures with mana value 3 or less* and took **Stoneforge Mystic x2, Bloom Tender,
+Ardenn and Helm of the Host.** One of those Mystics was a **Helm of the Host token copy of Stoneforge
+Mystic**, whose ETB had tutored another Equipment — a tidy engine that lived exactly one turn. Same
+card that gutted the deck in game 3; **it is two for two, and the mode that does it is always
+artifacts.**
+
+**Checked against `game_changers.md`, not memory:** none of Umezawa's Jitte, Mother of Runes,
+Sunforger, Austere Command, Bruenor Battlehammer, Stoneforge Mystic, Aettir and Priwen or The Reaver
+Cleaver is on the official 53-card list.
+
+Pod note: Lesphares' **Soltari Priest, Zealot il-Vec and Dauthi Mercenary all have Shadow**, so they
+could only be blocked by shadow creatures — sleepy had none, making them unblockable all game. They
+spent every turn attacking Duba instead.
+
+**Forge's header says "Game Outcome: Turn 17"; the log body runs to turn 33.** `ceil(33/2) = 17`.
+Fifteenth consecutive confirmation of the halving rule.
+
+### Logged win — 2026-12-12 (3rd game), four-player pod, won on own turn 11 (log turn 42), 18m45s
+
+sleepy 1 — Amaerilde 0, Tiffany 0, Modric 0. Seating was Tiffany -> Modric -> **sleepy 3rd** ->
+Amaerilde, so sleepy's turns were log turns 3, 7, 11, 15, 19, 23, 27, 31, 35, 39 and 42 — **own turn
+11**.
+
+Tiffany was Bant Doctor Who artifacts (Sarah Jane Smith, Clue and Food tokens, Academy Manufactor);
+Modric was Golgari counters on **Reyhan + Falthis**; Amaerilde was Orzhov Angels and reanimation.
+
+**TWO OPPONENTS DIED TO 21 COMMANDER DAMAGE WHILE STILL ON POSITIVE LIFE.**
+
+| Player | Tifa's connections | Total | Life when they died |
+|---|---|---|---|
+| **Modric** | 7 + 8 (own turn 6), 13 (own turn 10) | **28** | **9** |
+| **Amaerilde** | 14 (own turn 10), 16 (own turn 11) | **30** | **13** |
+| Tiffany | 17 + 5 (own turn 11) | — | **−2**, life loss |
+
+Only Tiffany died the ordinary way. **First logged game where two players fell to the 21 rule**, and
+it doubles down on game 6: against a lifegain or high-life pod, **do not try to burn through the life
+total — count connections.** Six hits from Tifa kills anybody regardless of how much life they have
+gained.
+
+**THIS WAS THE FIVE-SWORD PILE, THE EXACT OPPOSITE BUILD FROM GAMES 5-7.** No Aettir and Priwen
+anywhere. Just Equipment stacked on one Tifa, and the arithmetic is exact:
+
+| Own turn | Equipment on Tifa | Static bonus | Melee c1 / c2 | **Power c1 / c2** |
+|---|---|---|---|---|
+| 6 (log 23) | Sinew and Steel | +2/+2 | +1 / +2 | **7** / **8** |
+| 10 (log 39) | + Hammer of Nazahn, Fire and Ice, Forge and Frontier | +8 | +1 / +2 | **13** / **14** |
+| 11 (log 42) | + Hearth and Home, Aetherspark counter | +11 | +1 / +2 | **16** / **17** |
+
+**HAMMER OF NAZAHN ASSEMBLED ALL OF IT FOR FREE.** The Aetherspark, Helm of the Host, Sword of Hearth
+and Home and the Hammer itself each attached to Tifa on arrival with no equip cost paid. Six
+connections over three turns, and **every Sword's on-damage trigger fired on each one** — Sword of
+Fire and Ice killed Sarah Jane Smith twice, Sword of Sinew and Steel destroyed Charcoal Diamond and
+Academy Manufactor, Sword of Forge and Frontier exiled two playable cards per hit.
+
+**SWORD OF HEARTH AND HOME'S BLINK WAS CORRECT THIS TIME — IT HIT ASTOR, NOT TIFA.**
+
+Game 5 recorded this trigger exiling sleepy's own loaded Tifa and wasting the extra combat. On log
+turn 42 it pointed at **Astor, Bearer of Blades**, and the log shows **Astor's ETB dig resolving
+twice** — once on cast, once on the blink. **The rule is: point the blink at a creature whose ETB you
+want again (Astor, Nazahn, Cloud), and never at the equipped creature.** Used that way it is a value
+engine, not a liability.
+
+**THE BIG MISS: HALVAR AND TIFA NEVER SHARED THE BOARD.**
+
+> Halvar, God of Battle — *Creatures you control that are enchanted or equipped have **double
+> strike**.*
+
+Per game 3, double strike splits the first combat into two damage events and **doubles the extra
+combats**. Halvar was on the battlefield log turns 27-33. Tifa died to The Night of the Doctor on turn
+25 and was not recast until turn 35. **They missed each other by a single turn.** With Halvar alive on
+own turn 10, that one Tifa's single damage event becomes two — **two extra combats instead of one**,
+with a 13-power attacker and three live opponents. **Halvar is the highest-value card in the deck to
+protect, because he is a second Embercleave for the engine.**
+
+**THREE ANSWERS HIT THIS BOARD AND NONE OF THEM STUCK.**
+
+| Log turn | Card | Took |
+|---|---|---|
+| 25 | **The Night of the Doctor**, chapter I (Tiffany) | *destroy all creatures* — Tifa and Kutzil |
+| 33 | **Time Wipe** (Tiffany) | Halvar, God of Battle and Lightning, Army of One |
+| 40 | **Angel of Serenity** (Amaerilde) | **exiled Halvar, Lightning and Kutzil in one ETB trigger** |
+
+Tifa was recast on log turn 35 and that was enough. Note Angel of Serenity returns the exiled cards to
+their owners' **hands** when it leaves the battlefield — killing it gives the cards back.
+
+**KUTZIL, MALAMET EXEMPLAR IS A PROTECTION PIECE, NOT JUST A DRAW ENGINE.** *"Your opponents can't
+cast spells during your turn"* means no instant-speed removal, no Flawless Maneuver, no fog while you
+are stringing combats together. **Cast Kutzil before the big turn, not after.** It also drew a card on
+each of own turn 6's two connections.
+
+**AURA SHARDS DESTROYED SEAT OF THE SYNOD — AN ARTIFACT *LAND*.** Artifact lands are legal targets,
+so Aura Shards is land destruction against affinity decks. Across the game it also ate Hardened
+Scales, Ripples of Undeath, Master's Guidance, Day of Destiny, Talisman of Hierarchy and a pile of
+Clue and Food tokens. **It was cast on log turn 15 and generated value on every creature for the rest
+of the game.**
+
+One rules detail behind a log line: **Liesa, Forgotten Archangel** reads *if a creature an opponent
+controls would die, exile it instead* — which is why Sword of Fire and Ice's second kill on Sarah
+Jane Smith exiled her rather than binning her, and why none of sleepy's dead creatures were
+recurrable while Liesa was out.
+
+**The formula held three more times.** Own turns 6 and 10: one Tifa, one qualifying event, two
+combats each. Own turn 11: **two** Tifa abilities (the commander plus a Helm token) and one qualifying
+event, so **two extra combats were banked** — only one was needed, because Tiffany died in combat 2.
+The Helm token was chump-blocked by Angel of Serenity and contributed no damage event of its own.
+
+**Forge's header says "Game Outcome: Turn 21"; the log body runs to turn 42.** `ceil(42/2) = 21`.
+Sixteenth consecutive confirmation of the halving rule.
